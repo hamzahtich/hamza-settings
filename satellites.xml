@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<satellites>
+<sat name="52.5E Yahsat" flags="1" position="525">
+<transponder frequency="11747" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11823" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11938" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12015" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12054" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12092" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12130" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12169" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="42.0E Turksat" flags="1" position="420">
+<transponder frequency="11855" symbol_rate="30000" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11977" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12015" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12054" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12094" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12130" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12265" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12380" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="26.0E Badr" flags="1" position="260">
+<transponder frequency="11747" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11823" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11900" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11938" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12015" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12054" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12092" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12130" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12169" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12207" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12245" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12303" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12341" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12380" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12418" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12456" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="25.5E Es'hail" flags="1" position="255">
+<transponder frequency="10730" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10770" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10810" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10850" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10890" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10930" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11000" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11084" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="19.2E Astra 1" flags="1" position="192">
+<transponder frequency="11038" symbol_rate="22000" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11127" symbol_rate="22000" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11229" symbol_rate="22000" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11318" symbol_rate="22000" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11435" symbol_rate="22000" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11538" symbol_rate="22000" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11612" symbol_rate="22000" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11720" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11856" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11934" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12012" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12090" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12168" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12246" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12324" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12402" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="16.0E Eutelsat 16A" flags="1" position="160">
+<transponder frequency="11262" symbol_rate="30000" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11304" symbol_rate="30000" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11345" symbol_rate="30000" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11387" symbol_rate="30000" polarization="1
+<sat name="13.0E Hotbird" flags="1" position="130">
+<transponder frequency="10719" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10758" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10796" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10834" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10873" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10911" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10949" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10992" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11034" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11075" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11117" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11158" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11200" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11240" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11278" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11317" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11355" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11393" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11432" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11470" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11508" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11546" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11585" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11623" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11662" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="13.0E Hotbird 2" flags="1" position="130">
+<transponder frequency="11700" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11739" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11778" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11817" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11856" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11895" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11934" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11973" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12012" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12051" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12090" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12129" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12168" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12207" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12246" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12284" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12322" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12360" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12399" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12437" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12476" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12515" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12554" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12593" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="7.0W Nilesat" flags="1" position="-70">
+<transponder frequency="10815" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10853" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10892" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10930" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10971" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11012" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11054" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11096" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11137" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11179" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11219" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11258" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11296" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11334" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11373" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11411" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11449" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11488" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11526" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11564" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11603" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11641" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11680" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11718" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11757" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="7.0W Nilesat 2" flags="1" position="-70">
+<transponder frequency="11785" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11823" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11862" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11900" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11938" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11977" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12015" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12054" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12092" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12130" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12169" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12207" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12226" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12264" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12303" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12341" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12379" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12418" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12456" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12495" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12521" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12560" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12598" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12637" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="8.0W Eutelsat 8 West" flags="1" position="-80">
+<transponder frequency="11012" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11054" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11096" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11137" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11179" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11219" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11258" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11296" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11334" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11512" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11555" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11595" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11636" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11678" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12562" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12604" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12646" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12688" symbol_rate="27500" polarization="0" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="5.0W Eutelsat 5 West" flags="1" position="-50">
+<transponder frequency="11096" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11137" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11179" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11219" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11258" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11296" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11334" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11373" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11411" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11449" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11488" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11512" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11554" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11595" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11636" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11678" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12669" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12700" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="30.0W Hispasat" flags="1" position="-300">
+<transponder frequency="10890" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10930" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="10971" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11012" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11054" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11096" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11137" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11179" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11219" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11258" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11302" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11343" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11385" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11426" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11468" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11509" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11551" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11592" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11634" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11675" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="9.0E Eutelsat 9B" flags="1" position="90">
+<transponder frequency="11727" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11766" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11804" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11843" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11881" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11919" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11958" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11996" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12034" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="12073" symbol_rate="27500" polarization="1" fec_inner="2" system="0" modulation="1"/>
+</sat>
+<sat name="34.5W Intelsat 35e" flags="1" position="-345">
+<transponder frequency="11566" symbol_rate="30000" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11606" symbol_rate="30000" polarization="0" fec_inner="2" system="0" modulation="1"/>
+<transponder frequency="11646" symbol_rate="30000" polarization="0" fec_inner="2" system="0" modulation="1"/>
+</sat>
+</satellites>
